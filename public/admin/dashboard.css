@@ -1,0 +1,571 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f0f2f5;
+  color: #1a1a2e;
+}
+
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63);
+  padding: 1.5rem;
+}
+
+.login-box {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+  text-align: center;
+  color: #1a1a2e;
+  margin-bottom: 0.3rem;
+}
+
+.login-box p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.login-box .form-group {
+  margin-bottom: 1rem;
+}
+
+.login-box label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+  font-size: 0.9rem;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+}
+
+.login-box input:focus {
+  outline: none;
+  border-color: #302b63;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 0.8rem;
+  background: #302b63;
+  color: white;
+  border: none;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 0.5rem;
+}
+
+.login-box button:hover {
+  background: #1a1a2e;
+}
+
+.login-error {
+  color: #e94560;
+  text-align: center;
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+}
+
+.admin-header {
+  background: #1a1a2e;
+  color: white;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.admin-header h1 {
+  font-size: 1.8rem;
+}
+
+.logout-btn {
+  background: #e94560;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.logout-btn:hover {
+  background: #c73652;
+}
+
+.admin-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.admin-section {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.admin-section h2 {
+  margin-bottom: 1.2rem;
+  color: #1a1a2e;
+}
+
+.orders-list {
+  overflow-x: auto;
+}
+
+.order-item {
+  background: #f8f9fa;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+  border-left: 4px solid #302b63;
+}
+
+.order-item .order-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.order-item .order-id {
+  font-weight: 700;
+  color: #302b63;
+}
+
+.order-item .order-status {
+  font-size: 0.85rem;
+  padding: 0.2rem 0.8rem;
+  border-radius: 2rem;
+  background: #e0e0e0;
+}
+
+.order-item .order-details {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.order-item .order-details span {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.order-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.order-actions button {
+  padding: 0.3rem 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.order-actions .btn-processing {
+  background: #f39c12;
+  color: white;
+}
+
+.order-actions .btn-waiting {
+  background: #3498db;
+  color: white;
+}
+
+.order-actions .btn-paid {
+  background: #2ecc71;
+  color: white;
+}
+
+.order-actions .btn-done {
+  background: #27ae60;
+  color: white;
+}
+
+.order-actions .btn-payment {
+  background: #8e44ad;
+  color: white;
+}
+
+.order-actions .btn-done-final {
+  background: #2c3e50;
+  color: white;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.2rem 0.8rem;
+  border-radius: 2rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #f39c12;
+  color: white;
+}
+.status-processing {
+  background: #3498db;
+  color: white;
+}
+.status-waiting_payment {
+  background: #9b59b6;
+  color: white;
+}
+.status-paid {
+  background: #2ecc71;
+  color: white;
+}
+.status-done {
+  background: #27ae60;
+  color: white;
+}
+
+.invoice-box {
+  background: #f8f9fa;
+  border: 2px solid #ddd;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  max-width: 400px;
+}
+
+.invoice-box h3 {
+  color: #2c3e50;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+.invoice-box .receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.invoice-box .receipt-total {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #27ae60;
+  margin-top: 0.5rem;
+  text-align: right;
+}
+
+.price-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.price-form .form-group {
+  margin: 0;
+}
+
+.price-form input {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.price-form input:focus {
+  outline: none;
+  border-color: #302b63;
+}
+
+.price-form button {
+  background: #302b63;
+  color: white;
+  border: none;
+  padding: 0 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.price-form button:hover {
+  background: #1a1a2e;
+}
+
+.price-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0.8rem;
+  background: #f8f9fa;
+  border-radius: 0.5rem;
+  margin-bottom: 0.4rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.price-list-item .pl-info {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.price-list-item .pl-name {
+  font-weight: 600;
+}
+
+.price-list-item .pl-price {
+  color: #e94560;
+  font-weight: 700;
+}
+
+.price-list-item .pl-desc {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.price-list-item .pl-actions button {
+  padding: 0.3rem 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-left: 0.3rem;
+}
+
+.price-list-item .pl-actions .delete-btn {
+  background: #e94560;
+  color: white;
+}
+
+.qris-upload {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.qris-upload input[type="file"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.5rem;
+  border: 2px dashed #ddd;
+  border-radius: 0.5rem;
+}
+
+#qrisPreview img {
+  max-width: 200px;
+  max-height: 200px;
+  margin-top: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.add-product-btn {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.add-product-btn:hover {
+  background: #27ae60;
+}
+
+.product-form {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.product-form h3 {
+  margin-bottom: 1rem;
+  color: #1a1a2e;
+}
+
+.product-form .form-group {
+  margin-bottom: 0.8rem;
+}
+
+.product-form input,
+.product-form textarea {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.product-form input:focus,
+.product-form textarea:focus {
+  outline: none;
+  border-color: #302b63;
+}
+
+.product-form .form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.product-form .btn-submit {
+  background: #302b63;
+  color: white;
+  border: none;
+  padding: 0.6rem 2rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.product-form .btn-submit:hover {
+  background: #1a1a2e;
+}
+
+.product-form .btn-cancel {
+  background: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 0.6rem 2rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.product-form .btn-cancel:hover {
+  background: #ccc;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.product-item {
+  background: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: all 0.3s;
+}
+
+.product-item:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.product-item .product-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+  background: #f0f0f0;
+}
+
+.product-item .product-name {
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.product-item .product-price {
+  color: #e94560;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.product-item .product-desc {
+  color: #666;
+  font-size: 0.85rem;
+  margin: 0.3rem 0;
+}
+
+.product-item .product-category {
+  display: inline-block;
+  background: #e0e0e0;
+  padding: 0.1rem 0.6rem;
+  border-radius: 2rem;
+  font-size: 0.75rem;
+  color: #555;
+}
+
+.product-item .product-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.product-item .product-actions button {
+  padding: 0.2rem 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.product-item .product-actions .edit-btn {
+  background: #3498db;
+  color: white;
+}
+
+.product-item .product-actions .delete-btn {
+  background: #e94560;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .price-form {
+    grid-template-columns: 1fr;
+  }
+  
+  .admin-header h1 {
+    font-size: 1.4rem;
+  }
+  
+  .product-list {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
